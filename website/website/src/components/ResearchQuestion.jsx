@@ -2,7 +2,6 @@ export default function ResearchQuestion() {
   return (
     <section className="section" id="question">
       <div className="container">
-        <span className="section__label">Research Question</span>
         <h2 className="section__title">What drives violent crime across U.S. counties?</h2>
 
         <blockquote className="rq__quote">

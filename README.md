@@ -51,41 +51,13 @@ Finally, I use SHAP values to identify the most important predictors of violent 
 
 ## Workflow
 
-**01_data_preprocessing.ipynb**
+Run these notebooks in order from the repository root or the `code` folder.
 
-Input:
-- FBI UCR county crime data (`mikejohnsonjr/united-states-crime-rates-by-county` via Kaggle)
-- ACS 2023 unemployment data (`Unemployment2023.csv`)
-- ACS 2023 poverty data (`Poverty2023.csv`)
-- ACS 2023 education data (`Education2023.csv`)
+1. `01_data_preprocessing.ipynb` reads the joined county data from `data/raw_data.csv` and writes `data/processed_data.csv`.
+2. `02_workflow_eda.ipynb` summarizes the processed data and displays the saved workflow diagram and crime histogram.
+3. `03_analysis.ipynb` fits the models, displays the saved figures, and writes `model_comparison.csv` and `threshold_summary.csv` to `output/`.
 
-Output:
-- `processed_data.csv` (3,123 counties × 8 columns)
-
----
-
-**02_workflow_eda.ipynb**
-
-Input:
-- `processed_data.csv`
-
-Output:
-- Summary statistics printed to notebook
-- `research_workflow.png`
-- `crime_hist.png`
-
----
-
-**03_analysis.ipynb**
-
-Input:
-- `processed_data.csv`
-
-Output:
-- `output/model_comparison.csv`
-- `output/threshold_summary.csv`
-- Figures: `ols_coefficients.png`, `model_comparison.png`, `shap_importance.png`, `poverty_threshold_curve.png`, `unemployment_threshold_curve.png`
-
+Install the notebook dependencies with `python -m pip install pandas numpy statsmodels scikit-learn xgboost shap ipython`.
 
 ## Main Findings
 
@@ -95,6 +67,8 @@ Output:
 | Random Forest | 0.197 |
 | XGBoost | 0.207 |
 
+The table reports the results from the saved figures. A rerun with XGBoost 3.4.1 gave a test R? of 0.199 and the same 16.6% poverty threshold. The notebooks display the saved figures and print the results from the current run.
+
 - Poverty is the strongest predictor of county-level violent crime.
 - Machine learning models outperform linear regression in predictive accuracy.
 - A poverty threshold emerges at approximately **16.6%**.
@@ -103,27 +77,10 @@ Output:
 
 ## Repository Structure
 
-```text
-## Repository Structure
-
-├── code/
-│   ├── 01_data_preprocessing.py
-│   ├── 02_workflow_eda.py
-│   └── 03_analysis.py
-│
-├── data/
-│   ├── processe_data/
-│   └── raw_data/
-│
-├── output/
-│   ├── crime_hist.png
-│   ├── ols_coefficients.png
-│   ├── model_comparison.png
-│   ├── shap_importance.png
-│   ├── poverty_threshold_curve.png
-│   └── unemployment_threshold_curve.png
-
-```
+- `code/` contains the three notebooks.
+- `data/` contains the joined and cleaned county CSV files.
+- `output/` contains the saved figures and receives the tables from the analysis.
+- `website/website/` contains the project site and its figures.
 
 ## Author
 

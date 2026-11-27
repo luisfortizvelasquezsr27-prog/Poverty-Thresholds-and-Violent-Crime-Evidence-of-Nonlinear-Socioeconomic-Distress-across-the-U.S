@@ -17,7 +17,6 @@ export default function Takeaways() {
   return (
     <section className="section" id="takeaways">
       <div className="container">
-        <span className="section__label">Takeaways</span>
         <h2 className="section__title">What this analysis tells us</h2>
         <p className="section__body">
           Three conclusions emerge consistently across OLS, nonlinear specifications,

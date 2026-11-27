@@ -1,12 +1,10 @@
 export default function Results() {
   return (
-    <section className="section section--alt" id="results">
+    <section className="section" id="results">
       <div className="container">
-        <span className="section__label">Results</span>
         <h2 className="section__title">A poverty threshold emerges at 16.6%</h2>
 
         <div className="results__finding">
-          <span className="results__finding-icon">◆</span>
           <div>
             <div className="results__finding-title">Central finding</div>
             <div className="results__finding-body">
@@ -18,7 +16,6 @@ export default function Results() {
           </div>
         </div>
 
-        {/* Primary figures — full width */}
         <div className="results__figure">
           <span className="results__figure-label">Figure 1 — Primary finding</span>
           <img
@@ -49,7 +46,6 @@ export default function Results() {
           </p>
         </div>
 
-        {/* Secondary figures — two columns */}
         <div className="results__secondary">
           <div className="results__figure">
             <span className="results__figure-label">Figure 3 — Model comparison</span>
@@ -78,7 +74,6 @@ export default function Results() {
           </div>
         </div>
 
-        {/* Supporting bullets */}
         <div className="results__bullets">
           <div className="results__bullet">
             Poverty is the strongest individual predictor of violent crime across U.S.

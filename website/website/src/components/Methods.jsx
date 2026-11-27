@@ -35,7 +35,6 @@ export default function Methods() {
   return (
     <section className="section" id="methods">
       <div className="container">
-        <span className="section__label">Methods</span>
         <h2 className="section__title">From linear baseline to nonlinear threshold detection</h2>
         <p className="section__body">
           We move from a simple OLS benchmark through increasingly flexible models, ending
@@ -46,7 +45,6 @@ export default function Methods() {
         <div className="methods__steps">
           {steps.map((s) => (
             <div key={s.num} className="method-card">
-              <div className="method-card__num">Step {s.num}</div>
               <div className="method-card__title">{s.title}</div>
               <div className="method-card__desc">{s.desc}</div>
             </div>

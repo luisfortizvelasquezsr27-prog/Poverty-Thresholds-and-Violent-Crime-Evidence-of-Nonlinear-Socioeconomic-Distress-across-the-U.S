@@ -1,8 +1,7 @@
 export default function DataSection() {
   return (
-    <section className="section section--alt" id="data">
+    <section className="section" id="data">
       <div className="container">
-        <span className="section__label">Data</span>
         <h2 className="section__title">County-level crime and socioeconomic data</h2>
         <p className="section__body">
           Two nationally representative datasets are merged on 5-digit FIPS county codes,
